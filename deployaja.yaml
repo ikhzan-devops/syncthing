@@ -1,4 +1,4 @@
-name: syncthing
+name: syncthing 
 version: 1.0.0
 description: My awesome application
 container:
@@ -6,7 +6,7 @@ container:
   port: 3000
 resources:
   cpu: 500m
-  memory: 100Mi
+  memory: 150Mi
   replicas: 1
 env:
   - name: NODE_ENV
